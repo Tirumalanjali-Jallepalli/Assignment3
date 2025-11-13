@@ -1,0 +1,475 @@
+<html>
+    <body>
+
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+        <title>Amsterdam - premium responsive admin template by Eugene Kopyov</title>
+        <link href="css/main.css" rel="stylesheet" type="text/css" />
+        <!--[if IE]> <link href="css/ie.css" rel="stylesheet" type="text/css"> <![endif]-->
+        
+        <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.1/jquery.min.js"></script>
+        <script type="text/javascript" src="js/jquery_ui_custom.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/charts/excanvas.min.js"></script>
+        <script type="text/javascript" src="js/plugins/charts/jquery.sparkline.min.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/forms/jquery.tagsinput.min.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.inputlimiter.min.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.maskedinput.min.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.autosize.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.ibutton.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.dualListBox.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.validate.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.uniform.min.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.select2.min.js"></script>
+        <script type="text/javascript" src="js/plugins/forms/jquery.cleditor.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/uploader/plupload.js"></script>
+        <script type="text/javascript" src="js/plugins/uploader/plupload.html4.js"></script>
+        <script type="text/javascript" src="js/plugins/uploader/plupload.html5.js"></script>
+        <script type="text/javascript" src="js/plugins/uploader/jquery.plupload.queue.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/wizard/jquery.form.wizard.js"></script>
+        <script type="text/javascript" src="js/plugins/wizard/jquery.form.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/ui/jquery.collapsible.min.js"></script>
+        <script type="text/javascript" src="js/plugins/ui/jquery.timepicker.min.js"></script>
+        <script type="text/javascript" src="js/plugins/ui/jquery.jgrowl.min.js"></script>
+        <script type="text/javascript" src="js/plugins/ui/jquery.pie.chart.js"></script>
+        <script type="text/javascript" src="js/plugins/ui/jquery.fullcalendar.min.js"></script>
+        <script type="text/javascript" src="js/plugins/ui/jquery.elfinder.js"></script>
+        <script type="text/javascript" src="js/plugins/ui/jquery.fancybox.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/tables/jquery.dataTables.min.js"></script>
+        
+        <script type="text/javascript" src="js/plugins/bootstrap/bootstrap.min.js"></script>
+        <script type="text/javascript" src="js/plugins/bootstrap/bootstrap-bootbox.min.js"></script>
+        <script type="text/javascript" src="js/plugins/bootstrap/bootstrap-progressbar.js"></script>
+        <script type="text/javascript" src="js/plugins/bootstrap/bootstrap-colorpicker.js"></script>
+        
+        <script type="text/javascript" src="js/functions/custom.js"></script>
+        
+        </head>
+        
+        <body>
+        
+        <!-- Top nav -->
+        <div id="top">
+            <div class="top-wrapper">
+                <a href="index.html" title=""><img src="images/logo.png" class="logo" alt="" /></a>
+                <ul class="topnav">
+                    <li class="topuser">
+                       <!-- <a title="" data-toggle="dropdown"><img src="images/user.png" alt="" /><span>Eugene Kopyov</span><i class="caret"></i></a>-->
+                        <ul class="dropdown-menu">
+                            <li><a href="#" title=""><span class="user-profile"></span>My profile</a></li>
+                            <li><a href="#" title=""><span class="user-stats"></span>Statistics <strong>2</strong></a></li>
+                            <li><a href="#" title=""><span class="user-settings"></span>Switch user</a></li>
+                            <li><a href="#" title=""><span class="user-logout"></span>Logout</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" title=""><b class="settings"></b></a></li>
+                    <li><a href="#" title=""><b class="mail"></b></a></li>
+                    <li class="search">
+                        <a title=""><b class="search"></b></a>
+                        <form class="top-search" action="#">
+                            <input type="text" placeholder="Search..." />
+                            <input type="submit" value="" />
+                        </form>
+                    </li>
+                    <li class="sidebar-button"><a href="#" title=""><b class="responsive-nav"></b></a></li>
+                    <li><a href="#" title=""><b class="logout"></b></a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- /top nav -->
+        
+        <!-- Main wrapper -->
+        <div class="wrapper three-columns">
+        
+            <!-- Left sidebar -->
+            <div class="sidebar" id="left-sidebar">
+                <ul class="navigation standard"><!-- standard nav -->
+                    <li><a href="index.html" title=""><img src="images/icons/mainnav/dashboard.png" alt="" />Dashboard</a></li>
+                    <li><a href="#" title="" class="expand"><img src="images/icons/mainnav/form-elements.png" alt="" />Form elements<strong>3</strong></a>
+                        <ul>
+                            <li><a href="forms.html" title="">Main elements</a></li>
+                            <li><a href="form_wizards.html" title="">Wizards</a></li>
+                            <li><a href="form_grid.html" title="">Inputs grid</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" title="" class="expand"><img src="images/icons/mainnav/components.png" alt="" />Components<strong>4</strong></a>
+                        <ul>
+                            <li><a href="content_components.html" title="">Content components</a></li>
+                            <li><a href="bootstrap_components.html" title="">Bootstrap components</a></li>
+                            <li><a href="gallery.html" title="">Gallery &amp; thumbs</a></li>
+                            <li><a href="content_grid.html" title="">Content grid</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="buttons.html" title=""><img src="images/icons/mainnav/buttons-icons.png" alt="" />Icons &amp; buttons</a></li>
+                    <li><a href="charts.html" title=""><img src="images/icons/mainnav/charts.png" alt="" />Charts &amp; graphs</a></li>
+                    <li class="active"><a href="details.html" title=""><img src="images/icons/mainnav/messages.png" alt="" />details</a></li>
+                    <li><a href="tables.html" title=""><img src="images/icons/mainnav/tables.png" alt="" />Tables</a></li>
+                    <li><a href="#" title="" class="expand"><img src="images/icons/mainnav/error-pages.png" alt="" />Error pages<strong>6</strong></a>
+                        <ul>
+                            <li><a href="403.html" title="">403 page</a></li>
+                            <li><a href="404.html" title="">404 page</a></li>
+                            <li><a href="405.html" title="">405 page</a></li>
+                            <li><a href="500.html" title="">500 page</a></li>
+                            <li><a href="503.html" title="">503 page</a></li>
+                            <li><a href="offline.html" title="">Offline page</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="typography.html" title=""><img src="images/icons/mainnav/typography.png" alt="" />Typography</a></li>
+                    <li><a href="calendar.html" title=""><img src="images/icons/mainnav/calendar.png" alt="" />Calendar</a></li>
+                    <li><a href="file_manipulation.html" title=""><img src="images/icons/mainnav/file-manipulations.png" alt="" />File manipulation</a></li>
+                    <li><a href="#" title="" class="expand"><img src="images/icons/mainnav/page-layouts.png" alt="" />Page layouts<strong>3</strong></a>
+                        <ul>
+                            <li><a href="2_columns.html" title="">2 columns</a></li>
+                            <li><a href="3_columns.html" title="">3 columns</a></li>
+                            <li><a href="tabbed_page.html" title="">Tabbed page</a></li>
+                        </ul>
+                    </li>
+                </ul><!-- /standard nav -->
+        
+               <div class="separator-doubled"></div>
+        
+                <!-- Stats progress -->
+                 <!--<ul class="block progress-statistics">
+                    <li>
+                        <strong>Windows PC</strong><strong class="pull-right">88%</strong>
+                        <div class="progress progress-danger slim"><div class="bar" data-percentage="88"></div></div>
+                    </li>
+                    <li>
+                        <strong>Mac</strong><strong class="pull-right">70%</strong>
+                        <div class="progress progress-info slim"><div class="bar" data-percentage="70"></div></div>
+                    </li>
+                    <li>
+                        <strong>iPad/iPhone</strong><strong class="pull-right">50%</strong>
+                        <div class="progress progress-success slim"><div class="bar" data-percentage="50"></div></div>
+                    </li>
+                    <li>
+                        <strong>Windows 8</strong><strong class="pull-right">22%</strong>
+                        <div class="progress progress-warning slim"><div class="bar" data-percentage="22"></div></div>
+                    </li>
+                </ul>-->
+                <!-- /stats progress -->
+        
+            </div>
+            <!-- /left sidebar -->
+            
+            
+            <!-- Main content -->
+            <div class="content">
+                
+                <!-- Info notice -->
+                
+                <!-- /info notice -->
+            
+                <div class="outer">
+                    <div class="inner">
+                        
+                        
+                        <div class="body">
+                            
+                            <!-- Middle navigation standard -->
+                            
+                            <!-- /middle navigation standard -->
+        
+                            <!-- Content container -->
+                            <div class="container">
+                            
+                                <!-- Timeline messages -->
+                                <div class="block well">
+                                    <div class="navbar">
+                                        <div class="navbar-inner">
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="details">
+                                        <div class="timeline-messages">
+                                            <div id="div1"  hidden>
+                                                <p id="SearchData1"></p>
+                                                <p id="CompleteData1"></p>
+                                            </div>
+                                            <div id="div2"  hidden>
+                                                <p id="SearchData2"></p>
+                                                <p id="CompleteData2"></p>
+                                            </div>
+                                            <div id="div3"  hidden>
+                                                <p id="SearchData3"></p>
+                                                <p id="CompleteData3"></p>
+                                            </div>
+                                            <div id="div4"  hidden>
+                                                <p id="SearchData4"></p>
+                                                <p id="CompleteData4"></p>
+                                            </div>
+                                            <div id="div5"  hidden>
+                                                <p id="SearchData5"></p>
+                                                <p id="CompleteData5"></p>
+                                            </div>
+                                            <div id="div6"  hidden>
+                                                <p id="SearchData6"></p>
+                                                <p id="CompleteData6"></p>
+                                            </div>
+                                            <div id="div7"  hidden>
+                                                <p id="SearchData7"></p>
+                                                <p id="CompleteData7"></p>
+                                            </div>
+                                            <div id="div8"  hidden>
+                                                <p id="SearchData8"></p>
+                                                <p id="CompleteData8"></p>
+                                            </div>
+                                            <div id="div9"  hidden>
+                                                <p id="SearchData9"></p>
+                                                <p id="CompleteData9"></p>
+                                            </div>
+                                            <div id="div10"  hidden>
+                                                <p id="SearchData10"></p>
+                                                <p id="CompleteData10"></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </body>
+        </html>
+        
+        <script>
+             fetch ('data.json')
+            .then(Response =>Response.json())
+            .then(data =>{
+                for(let i=0;i<data.length;i++){
+                   const search1 =data[i].SearchJSON;
+                   const SearchData=JSON.parse(search1);
+                   const completeJsondata =data[i].CompleteJSONData;
+                   const completeData=JSON.parse(completeJsondata);
+                   document.getElementById(`SearchData${i+1}`).innerHTML=`
+                   <h1>person${i+1} detilas are:</h1>
+                   <h2><b>SearchJson data is :</b></h2><br>
+                   <p>DocketCombined : ${SearchData.SearchRecord[0].DocketCombined}</p>
+                   <p>DownloadDate : ${SearchData.SearchRecord[0].DownloadDate}</p>
+                   <p>SearchKey : ${SearchData.SearchRecord[0].SD[0].SearchKey}</p>
+                   <p>DisplayTitle : ${SearchData.SearchRecord[0].SD[0].DisplayTitle}</p>
+                   <p>DisplaySubTitle : ${SearchData.SearchRecord[0].SD[0].DisplaySubTitle}</p>
+                   <p>DisplayText1 : ${SearchData.SearchRecord[0].SD[0].DisplayText1}</p>
+                   <p>DisplayText2 : ${SearchData.SearchRecord[0].SD[0].DisplayText2}</p>
+                   <p>DisplayText3 : ${SearchData.SearchRecord[0].SD[0].DisplayText3}</p>
+                   <p>DisplayText4 : ${SearchData.SearchRecord[0].SD[0].DisplayText4}</p>
+                   <p>DisplayText5 : ${SearchData.SearchRecord[0].SD[0].DisplayText5}</p>
+                   <p>DisplayBadge : ${SearchData.SearchRecord[0].SD[0].DisplayBadge}</p>
+                   <p>DsiplayDate : ${SearchData.SearchRecord[0].SD[0].DsiplayDate}</p>
+                   <p>IncidentDate : ${SearchData.SearchRecord[0].SD[0].IncidentDate}</p><br>
+                   `;
+                   
+                   document.getElementById(`CompleteData${i+1}`).innerHTML=`
+                   <h2><b>CompleteJSONData data is :</b></h2><br>
+                   <p>DocketCombined : ${completeData.DocketInformation[0].DocketCombined}</p>
+                   <p>CourtCode : ${completeData.DocketInformation[0].CourtCode}</p>
+                   <p>Municipality : ${completeData.DocketInformation[0].Municipality}</p>
+                   <p>CaseType : ${completeData.DocketInformation[0].CaseType}</p>
+                   <p>DocketNo : ${completeData.DocketInformation[0].DocketNo}</p>
+                   <p>Location : ${completeData.DocketInformation[0].Location}</p>
+                   <p>Judge : ${completeData.DocketInformation[0].Judge}</p>
+                   <p>Phone : ${completeData.DocketInformation[0].Phone}</p>
+                   <p>Reason : ${completeData.DocketInformation[0].Reason}</p>
+                   <p>CaseNotes : ${completeData.DocketInformation[0].CaseNotes}</p>
+                   <p>RestrictionCode : ${completeData.DocketInformation[0].RestrictionCode}</p>
+                   <p>DownloadDate : ${completeData.DocketInformation[0].DownloadDate}</p><br>
+           
+                   <p>PersonID : ${completeData.DocketInformation[0].Charges[0].PersonID}</p>
+                   <p>CourtCode : ${completeData.DocketInformation[0].Charges[0].CourtCode}</p>
+                   <p>ChargeCode : ${completeData.DocketInformation[0].Charges[0].ChargeCode}</p>
+                   <p>TicketNumberEx : ${completeData.DocketInformation[0].Charges[0].TicketNumberEx}</p>
+                   <p>ViolationCode : ${completeData.DocketInformation[0].Charges[0].ViolationCode}</p>
+                   <p>ViolationDescription : ${completeData.DocketInformation[0].Charges[0].ViolationDescription}</p>
+                   <p>ViolationDate : ${completeData.DocketInformation[0].Charges[0].ViolationDate}</p>
+                   <p>ViolationTime : ${completeData.DocketInformation[0].Charges[0].ViolationTime}</p>
+                   <p>DispositionType : ${completeData.DocketInformation[0].Charges[0].DispositionType}</p>
+                   <p>DispositionMethod : ${completeData.DocketInformation[0].Charges[0].DispositionMethod}</p>
+                   <p>DispositionDate : ${completeData.DocketInformation[0].Charges[0].DispositionDate}</p>
+                   <p>DispositionFinding : ${completeData.DocketInformation[0].Charges[0].DispositionFinding}</p>
+                   <p>DispositionPlate : ${completeData.DocketInformation[0].Charges[0].DispositionPlate}</p>
+                   <p>DispositionTPay : ${completeData.DocketInformation[0].Charges[0].DispositionTPay}</p>
+                   <p>DispositionTicketNumberTrim : ${completeData.DocketInformation[0].Charges[0].DispositionTicketNumberTrim}</p>
+                   <p>DispositionFine : ${completeData.DocketInformation[0].Charges[0].DispositionFine}</p>
+                   <p>DispositionCost : ${completeData.DocketInformation[0].Charges[0].DispositionCost}</p>
+                   <p>DispositionMisc : ${completeData.DocketInformation[0].Charges[0].DispositionMisc}</p>
+                   <p>DispositionGuilty : ${completeData.DocketInformation[0].Charges[0].DispositionGuilty}</p>
+                   <p>DispositionViolationDate : ${completeData.DocketInformation[0].Charges[0].DispositionViolationDate}</p>
+                   <p>DispositionDisposedDate : ${completeData.DocketInformation[0].Charges[0].DispositionDisposedDate}</p>
+                   <p>SpeedMPH : ${completeData.DocketInformation[0].Charges[0].SpeedMPH}</p>
+                   <p>SpeedZone : ${completeData.DocketInformation[0].Charges[0].SpeedZone}</p>
+                   <p>ExcessWt : ${completeData.DocketInformation[0].Charges[0].ExcessWt}</p>
+                   <p>Plea : ${completeData.DocketInformation[0].Charges[0].Plea}</p>
+                   <p>PleaDate : ${completeData.DocketInformation[0].Charges[0].PleaDate}</p>
+                   <p>Finding : ${completeData.DocketInformation[0].Charges[0].Finding}</p>
+                   <p>FindingDate : ${completeData.DocketInformation[0].Charges[0].FindingDate}</p>
+                   <p>ConstZone : ${completeData.DocketInformation[0].Charges[0].ConstZone}</p>
+                   <p>SafCor : ${completeData.DocketInformation[0].Charges[0].SafCor}</p>
+                   <p>Multi : ${completeData.DocketInformation[0].Charges[0].Multi}</p>
+                   <p>isParking : ${completeData.DocketInformation[0].Charges[0].isParking}</p>
+                   <p>PersonalInjury : ${completeData.DocketInformation[0].Charges[0].PersonalInjury}</p>
+                   <p>TicketStatus : ${completeData.DocketInformation[0].Charges[0].TicketStatus}</p>
+                   <p>OfficerID : ${completeData.DocketInformation[0].Charges[0].OfficerID}</p>
+                   <p>Fine : ${completeData.DocketInformation[0].Charges[0].Fine}</p>
+                   <p>FinePaid : ${completeData.DocketInformation[0].Charges[0].FinePaid}</p>
+                   <p>Cost : ${completeData.DocketInformation[0].Charges[0].Cost}</p>
+                   <p>CostPaid : ${completeData.DocketInformation[0].Charges[0].CostPaid}</p>
+                   <p>WaivedDate : ${completeData.DocketInformation[0].Charges[0].WaivedDate}</p>
+                   <p>DateAdjourned : ${completeData.DocketInformation[0].Charges[0].DateAdjourned}</p>
+                   <p>IssueDate : ${completeData.DocketInformation[0].Charges[0].IssueDate}</p>
+                   <p>CourtDate : ${completeData.DocketInformation[0].Charges[0].CourtDate}</p>
+                   <p>EntryDate : ${completeData.DocketInformation[0].Charges[0].EntryDate}</p><br>
+           
+                   
+                   
+                   <p>VehicleID : ${completeData.DocketInformation[0].Vehicles[0].VehicleID}</p> 
+                   <p>Year : ${completeData.DocketInformation[0].Vehicles[0].Year}</p>
+                   <p>Type : ${completeData.DocketInformation[0].Vehicles[0].Type}</p>
+                   <p>Make : ${completeData.DocketInformation[0].Vehicles[0].Make}</p>
+                   <p>Color : ${completeData.DocketInformation[0].Vehicles[0].Color}</p>
+                   <p>VIN : ${completeData.DocketInformation[0].Vehicles[0].VIN}</p>
+                   <p>DLNumber : ${completeData.DocketInformation[0].Vehicles[0].DLNumber}</p>
+                   <p>CommercialVehicle : ${completeData.DocketInformation[0].Vehicles[0].CommercialVehicle}</p><br>
+                   
+                   <p>CourtCode : ${completeData.DocketInformation[0].Places[0].CourtCode}</p>
+                   <p>MunicipalityName : ${completeData.DocketInformation[0].Places[0].MunicipalityName}</p>
+                   <p>CountyName : ${completeData.DocketInformation[0].Places[0].CountyName}</p>
+                   <p>courtJudgeName : ${completeData.DocketInformation[0].Places[0].courtJudgeName}</p>
+                   <p>courtAddress : ${completeData.DocketInformation[0].Places[0].courtAddress}</p>
+                   <p>courtCity : ${completeData.DocketInformation[0].Places[0].courtCity}</p>
+                   <p>courtState : ${completeData.DocketInformation[0].Places[0].courtState}</p>
+                   <p>courtZip : ${completeData.DocketInformation[0].Places[0].courtZip}</p>
+                   <p>courtPhoneNumber : ${completeData.DocketInformation[0].Places[0].courtPhoneNumber}</p>
+                   <p>courtFaxNumber : ${completeData.DocketInformation[0].Places[0].courtFaxNumber}</p>
+                   <p>courtOperatingHours : ${completeData.DocketInformation[0].Places[0].courtOperatingHours}</p>
+                   <p>MunicipalityPopulation : ${completeData.DocketInformation[0].Places[0].MunicipalityPopulation}</p>
+                   <p>MunicipalityArea : ${completeData.DocketInformation[0].Places[0].MunicipalityArea}</p>
+                   <p>Latitude : ${completeData.DocketInformation[0].Places[0].Latitude}</p>
+                   <p>Longitude : ${completeData.DocketInformation[0].Places[0].Longitude}</p>
+                   <p>GNISCode : ${completeData.DocketInformation[0].Places[0].GNISCode}</p><br>
+           
+                   <p>PersonID : ${completeData.DocketInformation[0].Persons[0].PersonID}</p>
+                   <p>VehicleID : ${completeData.DocketInformation[0].Persons[0].VehicleID}</p>
+                   <p>FirstName : ${completeData.DocketInformation[0].Persons[0].FirstName}</p>
+                   <p>LastName : ${completeData.DocketInformation[0].Persons[0].LastName}</p>
+                   <p>MiddlenAME : ${completeData.DocketInformation[0].Persons[0].MiddlenAME}</p>
+                   <p>RelationShip : ${completeData.DocketInformation[0].Persons[0].RelationShip}</p>
+                   <p>DOB : ${completeData.DocketInformation[0].Persons[0].DOB}</p>
+                   <p>Sex : ${completeData.DocketInformation[0].Persons[0].Sex}</p><br>
+           
+                   <p>AddressType : ${completeData.DocketInformation[0].Persons[0].Addresses[0].AddressType}</p>
+                   <p>AddressLine1 : ${completeData.DocketInformation[0].Persons[0].Addresses[0].AddressLine1}</p>
+                   <p>AddressLine2 : ${completeData.DocketInformation[0].Persons[0].Addresses[0].AddressLine2}</p>
+                   <p>City : ${completeData.DocketInformation[0].Persons[0].Addresses[0].City}</p>
+                   <p>State : ${completeData.DocketInformation[0].Persons[0].Addresses[0].State}</p>
+                   <p>ZIP : ${completeData.DocketInformation[0].Persons[0].Addresses[0].ZIP}</p> 
+                   <p>Barcode : ${completeData.DocketInformation[0].Persons[0].Addresses[0].Barcode}</p>        
+                   `;
+                }  
+           
+            });
+        
+            if(window.location.hash==='#executefunc1'){
+               func1();
+           }
+           if(window.location.hash==='#executefunc2'){
+               func2();
+           }
+           if(window.location.hash==='#executefunc3'){
+               func3();
+           }
+           if(window.location.hash==='#executefunc4'){
+               func4();
+           } if(window.location.hash==='#executefunc5'){
+               func5();
+           }
+           if(window.location.hash==='#executefunc6'){
+               func6();
+           }
+           if(window.location.hash==='#executefunc7'){
+               func7();
+           }
+           if(window.location.hash==='#executefunc8'){
+               func8();
+           } if(window.location.hash==='#executefunc9'){
+               func9();
+           }
+           if(window.location.hash==='#executefunc10'){
+               func10();
+           }
+           function func1(){
+               $(document).ready(function()
+               {
+             
+                   $('#div1').show();
+               });
+           }
+           function func2(){
+               $(document).ready(function()
+               {
+           
+                   $('#div2').show();
+               });
+           }
+           function func3(){
+               $(document).ready(function()
+               {
+            
+                   $('#div3').show();
+               });
+           }
+           function func4(){
+               $(document).ready(function()
+               {
+           
+                   $('#div4').show();
+               });
+           }
+           function func5(){
+               $(document).ready(function()
+               {
+           
+                   $('#div5').show();
+               });
+           }  function func6(){
+               $(document).ready(function()
+               {
+           
+                   $('#div6').show();
+               });
+           }  function func7(){
+               $(document).ready(function()
+               {
+           
+                   $('#div7').show();
+               });
+           }
+           function func8(){
+               $(document).ready(function()
+               {
+           
+                   $('#div8').show();
+               });
+           }  function func9(){
+               $(document).ready(function()
+               {
+           
+                   $('#div9').show();
+               });
+           }  function func10(){
+               $(document).ready(function()
+               {
+           
+                   $('#div10').show();
+               });
+           }
+</script>
